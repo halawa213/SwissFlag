@@ -9,7 +9,7 @@
 * **Mini Projects:** برامج بسيطة زي `calculator` و `guess game`.
 * **Problem Solving:** حلول لمسائل من موقع **LeetCode**.
 
-## 🛠 الأدوات المستخدمة (Tech Stack)
+## الأدوات المستخدمة (Tech Stack)
 * **Language:** C++
 * **Compiler:** GCC / MinGW
 * **IDE:** VS Code
